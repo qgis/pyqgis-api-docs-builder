@@ -101,7 +101,7 @@ jobs:
 
       - name: Sticky PR comment
         if: ${{ always() && github.event_name == 'pull_request' && matrix.qgis_version == 'master' }}
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: docs-preview
           message: |
